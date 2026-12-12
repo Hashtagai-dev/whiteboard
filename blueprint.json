@@ -1,0 +1,26 @@
+{
+  "name": "whiteboard",
+  "version": "1.0.0",
+  "kind": "project",
+  "entry": "README.md",
+  "description": "Collaborative whiteboard like Excalidraw or tldraw: infinite canvas with pan and zoom, shapes, arrows that stay connected, freehand, text, images, frames, real-time collaboration with live cursors, conflict-free merging, undo per person, export to PNG/SVG, and sharing links. Spec-driven, with skeleton and questionnaire",
+  "image": "assets/icon.png",
+  "layers": [
+    "frontend",
+    "backend",
+    "api",
+    "data",
+    "infra"
+  ],
+  "stack": [
+    "TypeScript",
+    "Angular or React",
+    "Canvas 2D / SVG",
+    "Node.js WebSocket server",
+    "PostgreSQL",
+    "S3-compatible storage"
+  ],
+  "license": "MIT",
+  "origin": "Hashtag AI (original content)",
+  "reference": "Patterns studied in excalidraw/excalidraw, tldraw/tldraw, Yjs, Figma's multiplayer engineering posts, perfect-freehand and rough.js (no code copied)"
+}
